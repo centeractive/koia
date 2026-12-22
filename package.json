@@ -72,7 +72,7 @@
     "luxon": "^3.7.2",
     "material-icons": "^1.13.14",
     "oboe": "~2.1.7",
-    "papaparse": "~5.7.0",
+    "papaparse": "~5.7.2",
     "pivottable": "~2.23.0",
     "pouchdb": "~9.0.0",
     "pouchdb-find": "~9.0.0",
@@ -102,6 +102,7 @@
     "vitest": "^5.0.5"
   },
   "overrides": {
+    "papaparse": "$papaparse",
     "uuid": "11.1.1",
     "vite": "8.3.8"
   },
